@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ref_01",
+    "audio_path": "/home/tyuukau/work/exp/tts/train/train-omnivoice/refs/ref_01.wav",
+    "source_audio": "2M1Kz-6xiGI__0000135275-0000141936__37d5de87-092b-48d3-9661-3e1c856bbc6c__part0001.wav",
+    "duration": 6.714965986394557,
+    "text": "Chính sách nâng ngưỡng doanh thu không phát sinh nghĩa vụ thuế lên một tỷ đồng một năm đang nhận được sự quan tâm tích cực từ các hộ kinh doanh nhỏ."
+  },
+  {
+    "id": "ref_02",
+    "audio_path": "/home/tyuukau/work/exp/tts/train/train-omnivoice/refs/ref_02.wav",
+    "source_audio": "2M1Kz-6xiGI__0000142690-0000151736__eb723173-e78c-43de-965b-ef7141f48601__part0001.wav",
+    "duration": 8.924988662131518,
+    "text": "Hộ có quy mô doanh thu chưa lớn, việc giảm áp lực thuế được kỳ vọng sẽ giúp họ có thêm nguồn lực xoay vòng vốn, ổn định hoạt động và từng bước mở rộng sản xuất kinh doanh."
+  },
+  {
+    "id": "ref_03",
+    "audio_path": "/home/tyuukau/work/exp/tts/train/train-omnivoice/refs/ref_03.wav",
+    "source_audio": "2M1Kz-6xiGI__0000287692-0000301658__56b966fe-00c4-420b-b90f-250e6b02d4d6__part0001.wav",
+    "duration": 8.31501133786848,
+    "text": "Ngay sau khi quyết định số không tám hai không hai sáu của Thủ tướng Chính phủ về tín dụng đối với người sau cai nghiện ma túy có hiệu lực thi hành vào đầu tháng năm này,"
+  },
+  {
+    "id": "ref_04",
+    "audio_path": "/home/tyuukau/work/exp/tts/train/train-omnivoice/refs/ref_04.wav",
+    "source_audio": "2M1Kz-6xiGI__0000287692-0000301658__56b966fe-00c4-420b-b90f-250e6b02d4d6__part0002.wav",
+    "duration": 5.154965986394558,
+    "text": "Ngân hàng Chính sách xã hội Hương Thủy đã giải ngân cho khách hàng đầu tiên thuộc đối tượng áp dụng theo quyết định này."
+  },
+  {
+    "id": "ref_05",
+    "audio_path": "/home/tyuukau/work/exp/tts/train/train-omnivoice/refs/ref_05.wav",
+    "source_audio": "2M1Kz-6xiGI__0000341575-0000348480__7a98bdf6-8e1e-4429-a22c-9290a42f631e__part0001.wav",
+    "duration": 6.674965986394557,
+    "text": "Trong bốn tháng đầu năm hai không hai mươi sáu, công tác lao động việc làm và an sinh xã hội trên địa bàn thành phố Huế tiếp tục đạt nhiều kết quả tích cực."
+  }
+]
